@@ -1,0 +1,243 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: lightgray;
+    color: black;
+}
+
+header {
+    background: dimgray;
+    color: white;
+    text-align: center;
+}
+
+.logo {
+    margin: 0;
+    padding: 30px 10px 20px;
+    font-size: 40px;
+    animation: logoAnimacja 2s infinite;
+}
+
+@keyframes logoAnimacja {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.12); }
+}
+
+.menu {
+    background: gray;
+}
+
+.menu a {
+    display: inline-block;
+    padding: 12px 18px;
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    background: darkgray;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+h2, h3 {
+    color: dimgray;
+}
+
+.zdjecia div {
+    float: left;
+    width: 31%;
+    margin: 1%;
+    border: 1px solid silver;
+    background: white;
+}
+
+.zdjecia img {
+    width: 100%;
+    height: 220px;
+}
+
+.zdjecia p {
+    margin: 0;
+    padding: 8px;
+    text-align: center;
+}
+
+.tresc {
+    clear: both;
+    padding-top: 20px;
+}
+
+.glowna {
+    float: left;
+    width: 60%;
+    padding: 20px;
+    background: white;
+    border: 1px solid gainsboro;
+}
+
+.ciekawostka {
+    float: right;
+    width: 24%;
+    padding: 18px;
+    background: whitesmoke;
+    border: 1px solid silver;
+}
+
+.film {
+    width: 100%;
+}
+
+.film iframe {
+    width: 100%;
+    height: 300px;
+}
+
+section,
+.glowna,
+.ciekawostka {
+    margin-bottom: 20px;
+}
+
+section {
+    clear: both;
+    padding: 20px;
+    background: white;
+}
+
+.lista {
+    padding-left: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 8px;
+    border: 1px solid gainsboro;
+    text-align: left;
+}
+
+th {
+    background: gray;
+    color: white;
+}
+
+form {
+    max-width: 700px;
+}
+
+label {
+    display: block;
+    margin: 5px 0;
+}
+
+input,
+select,
+textarea,
+button {
+    width: 100%;
+    padding: 8px;
+}
+
+button {
+    width: auto;
+    margin-right: 5px;
+    background: dimgray;
+    color: white;
+    border: 0;
+}
+
+#mapa iframe {
+    width: 100%;
+    height: 300px;
+}
+
+footer {
+    clear: both;
+    padding: 15px;
+    background: dimgray;
+    color: white;
+    text-align: center;
+}
+
+@media (min-width: 600px) and (max-width: 1199px) {
+    main {
+        max-width: 900px;
+    }
+
+    .menu a {
+        width: 30%;
+        border-right: 1px solid gray;
+    }
+
+    .zdjecia div {
+        width: 48%;
+    }
+
+    .glowna,
+    .ciekawostka {
+        float: none;
+        width: 96%;
+        margin-top: 12px;
+    }
+}
+
+@media (max-width: 599px) {
+    main {
+        padding: 10px;
+    }
+
+    .logo {
+        font-size: 28px;
+    }
+
+    .menu a {
+        display: block;
+        width: 100%;
+        border-top: 1px solid lightgray;
+    }
+
+    .zdjecia div {
+        float: none;
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .glowna,
+    .ciekawostka {
+        float: none;
+        width: 96%;
+    }
+
+    .ciekawostka,
+    .film {
+        display: none;
+    }
+
+    table,
+    tr,
+    td,
+    th {
+        display: block;
+        width: 100%;
+    }
+
+    th,
+    td {
+        min-width: 0;
+        word-wrap: break-word;
+    }
+
+    button {
+        width: 100%;
+        margin: 5px 0;
+    }
+}

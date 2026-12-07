@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Maciej Mijal">
+    <meta name="keywords" content="7 cudów świata, historia, podróże, zabytki">
+    <meta name="description" content="Strona o siedmiu cudach świata.">
+    <link rel="stylesheet" href="style.css">
+    <title>7 cudów świata</title>
+</head>
+<body>
+    <header id="gora">
+        <h1 class="logo">7 CUDÓW ŚWIATA</h1>
+
+        <nav class="menu">
+            <a href="#zdjecia">Galeria</a>
+            <a href="#cuda">Cuda świata</a>
+            <a href="#tabela">Zestawienie</a>
+            <a href="#ankieta">Ankieta</a>
+            <a href="#mapa">Mapa</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="zdjecia">
+            <h2>Siedem niezwykłych miejsc</h2>
+            <div class="zdjecia">
+                <div><img src="img/piramida.jpg" alt="Wielki Mur Chiński"><p>Wielki Mur Chiński</p></div>
+                <div><img src="img/colosseum.jpg" alt="Koloseum"><p>Koloseum</p></div>
+                <div><img src="img/machu-picchu.jpg" alt="Machu Picchu"><p>Machu Picchu</p></div>
+                <div><img src="img/taj-mahal.jpg" alt="Taj Mahal"><p>Taj Mahal</p></div>
+                <div><img src="img/petra.jpg" alt="Petra"><p>Petra</p></div>
+                <div><img src="img/christ.jpg" alt="Statua Chrystusa"><p>Statua Chrystusa</p></div>
+                <div><img src="img/chichen-itza.jpg" alt="Chichen Itza"><p>Chichen Itza</p></div>
+            </div>
+        </section>
+
+        <div class="tresc">
+            <div class="glowna" id="cuda">
+                <h2>7 nowych cudów świata</h2>
+                <p>Lista została wybrana w głosowaniu organizowanym na całym świecie.</p>
+
+                <ol>
+                    <li><b>Wielki Mur Chiński</b> - długie umocnienie w Chinach.</li>
+                    <li><b>Petra</b> - starożytne miasto w Jordanii.</li>
+                    <li><b>Koloseum</b> - amfiteatr w Rzymie.</li>
+                    <li><b>Chichen Itza</b> - miasto Majów w Meksyku.</li>
+                    <li><b>Machu Picchu</b> - miasto Inków w Peru.</li>
+                    <li><b>Taj Mahal</b> - mauzoleum w Indiach.</li>
+                    <li><b>Statua Chrystusa</b> - pomnik w Rio de Janeiro.</li>
+                </ol>
+
+                <h3>Film o cudach świata</h3>
+                <div class="film">
+                    <iframe src="https://www.youtube-nocookie.com/embed/cpSNvM17o74" title="New7Wonders Introduction" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <p><a href="https://www.youtube.com/watch?v=cpSNvM17o74" target="_blank" rel="noopener noreferrer">Otwórz film na YouTube [otwiera się w nowej karcie]</a></p>
+
+                <p><a href="https://new7wonders.com/" target="_blank">Oficjalna strona [otwiera się w nowej karcie]</a></p>
+            </div>
+
+            <div class="ciekawostka">
+                <h2>Ciekawostka</h2>
+                <p>Najstarsza Petra powstała ponad dwa tysiące lat temu. Statua Chrystusa powstała dopiero w XX wieku.</p>
+                <p>Koloseum i Wielki Mur pokazują wielkość budownictwa starożytnego.</p>
+                <a href="#gora">Wróć na górę</a>
+            </div>
+        </div>
+
+        <section id="tabela">
+            <h2>Zestawienie</h2>
+            <table>
+                <tr><th>Obiekt</th><th>Kraj</th><th>Okres</th></tr>
+                <tr><td>Wielki Mur</td><td>Chiny</td><td>VII w. p.n.e. - XVII w.</td></tr>
+                <tr><td>Petra</td><td>Jordan</td><td>III w. p.n.e.</td></tr>
+                <tr><td>Koloseum</td><td>Włochy</td><td>I w. n.e.</td></tr>
+                <tr><td>Chichen Itza</td><td>Meksyk</td><td>VI-XII w.</td></tr>
+                <tr><td>Machu Picchu</td><td>Peru</td><td>XV w.</td></tr>
+                <tr><td>Taj Mahal</td><td>Indie</td><td>XVII w.</td></tr>
+                <tr><td>Statua Chrystusa</td><td>Brazylia</td><td>XX w.</td></tr>
+            </table>
+        </section>
+
+        <section id="ankieta">
+            <h2>Ankieta</h2>
+            <form>
+                <p><b>Ulubiony cud świata:</b></p>
+                <label><input type="radio" name="cud" value="petra"> Petra</label>
+                <label><input type="radio" name="cud" value="koloseum"> Koloseum</label>
+                <label><input type="radio" name="cud" value="machu"> Machu Picchu</label>
+
+                <p><label for="region">Region, który chcesz odwiedzić:</label></p>
+                <select id="region">
+                    <option>Europa</option>
+                    <option>Azja</option>
+                    <option>Afryka</option>
+                    <option>Ameryka Południowa</option>
+                </select>
+
+                <p><b>Co ciekawego Cię interesuje:</b></p>
+                <label><input type="checkbox" name="zainteresowania" value="historia"> Historia</label>
+                <label><input type="checkbox" name="zainteresowania" value="architektura"> Architektura</label>
+                <label><input type="checkbox" name="zainteresowania" value="podroze"> Podróże</label>
+
+                <p><label for="liczba">Liczba odwiedzonych cudów:</label></p>
+                <input type="number" id="liczba" min="0" max="7" value="0">
+
+                <p><label for="opis">Co chciałbyś zobaczyć?</label></p>
+                <textarea id="opis" rows="4"></textarea>
+
+                <p><button type="submit">Wyślij</button> <button type="reset">Wyczyść</button></p>
+            </form>
+        </section>
+
+        <section id="mapa">
+            <h2>Mapa: Koloseum</h2>
+            <iframe src="https://www.google.com/maps?q=Colosseum,+Rome,+Italy&output=embed" title="Mapa Koloseum"></iframe>
+        </section>
+    </main>
+
+    <footer>
+        <p><b>Autor:</b> Maciej Mijal</p>
+        <p><b>Klasa:</b> 2TB</p>
+    </footer>
+</body>
+</html>
