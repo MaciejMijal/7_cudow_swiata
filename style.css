@@ -48,6 +48,10 @@ h2, h3 {
     color: dimgray;
 }
 
+#zdjecia h2 {
+    text-align: center;
+}
+
 .zdjecia {
     position: relative;
     max-width: 760px;
